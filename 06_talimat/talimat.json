@@ -1,0 +1,128 @@
+{
+ "urun": {
+  "en": "Sending Love — Bear Mail DIY Desktop Sign",
+  "tr": "Aşk Postası — Kendin Yap Masaüstü Dekoru"
+ },
+ "surum": "v1 · 2026-12",
+ "sayfa": 2,
+ "qr_url": "https://elnevspresent.etsy.com",
+ "kod": {
+  "L1_arka_plaka": "L1",
+  "L2_cerceve_ve_bulut": "L2A",
+  "L2_yazi": "L2B",
+  "L3_ayiciklar": "L3",
+  "L4_ayaklar": "L4A",
+  "L4_burunlar": "L4B",
+  "L4_mektup": "L4C",
+  "L5_kalp_muhur": "L5",
+  "K2_taban_ust": "S1",
+  "K1_taban_alt": "S2"
+ },
+ "renkler": [
+  {
+   "parcalar": ["K1_taban_alt"],
+   "en": "Walnut Brown",
+   "tr": "Ceviz Kahve"
+  },
+  {
+   "parcalar": ["K2_taban_ust"],
+   "en": "Warm Cocoa",
+   "tr": "Sütlü Kakao"
+  },
+  {
+   "parcalar": ["L1_arka_plaka"],
+   "en": "Soft Sky Blue",
+   "tr": "Pastel Gök Mavisi"
+  },
+  {
+   "parcalar": ["L2_cerceve_ve_bulut"],
+   "en": "Warm Cream",
+   "tr": "Sıcak Krem"
+  },
+  {
+   "parcalar": ["L2_yazi", "L5_kalp_muhur"],
+   "en": "Berry Red",
+   "tr": "Kiraz Kırmızısı"
+  },
+  {
+   "parcalar": ["L3_ayiciklar"],
+   "en": "Caramel Brown",
+   "tr": "Karamel Kahve"
+  },
+  {
+   "parcalar": ["L4_ayaklar", "L4_burunlar"],
+   "en": "Cream Tan",
+   "tr": "Açık Bej"
+  },
+  {
+   "parcalar": ["L4_mektup"],
+   "en": "Ivory White",
+   "tr": "Fildişi Beyaz"
+  }
+ ],
+ "metin": {
+  "en": {
+   "baslik": "Assembly instructions",
+   "parca": "parts",
+   "boya": "<b>Paint first.</b> Lay all parts flat and paint each area in the colour number shown (front face and edges). The engraved lines mark where one colour ends and the next begins. Let everything dry completely before assembly.",
+   "ayak": "Not a toy. Keep small parts away from young children."
+  },
+  "tr": {
+   "baslik": "Montaj talimatı",
+   "parca": "parça",
+   "boya": "<b>Önce boyayın.</b> Tüm parçaları düz bir yüzeye serin, her alanı gösterilen renk numarasıyla boyayın (ön yüz ve kenarlar). Kazıma çizgileri bir rengin bitip diğerinin başladığı yeri gösterir. Montajdan önce tamamen kurumasını bekleyin.",
+   "ayak": "Oyuncak değildir. Küçük parçaları küçük çocuklardan uzak tutun."
+  }
+ },
+ "adimlar": [
+  {
+   "eski": ["L1_arka_plaka"],
+   "yeni": ["L2_cerceve_ve_bulut", "L2_yazi"],
+   "acilim": [0, 0, 45],
+   "balon": ["L1_arka_plaka", "L2_cerceve_ve_bulut", "L2_yazi"],
+   "en": "Glue L2A and L2B letters onto L1, aligning with the engraved guide lines.",
+   "tr": "L2A ve L2B harflerini L1 üzerindeki kazınmış kılavuz çizgilerine hizalayarak yapıştırın."
+  },
+  {
+   "eski": ["L1_arka_plaka", "L2_cerceve_ve_bulut", "L2_yazi"],
+   "yeni": ["L3_ayiciklar"],
+   "acilim": [0, 0, 45],
+   "balon": ["L3_ayiciklar"],
+   "en": "Glue L3 onto the stack, aligning with the engraved guide lines.",
+   "tr": "L3 parçasını kazınmış kılavuz çizgisinin üzerine hizalayarak yapıştırın."
+  },
+  {
+   "eski": ["L1_arka_plaka", "L2_cerceve_ve_bulut", "L2_yazi", "L3_ayiciklar"],
+   "yeni": ["L4_ayaklar", "L4_burunlar", "L4_mektup"],
+   "acilim": [0, 0, 45],
+   "balon": ["L4_ayaklar", "L4_burunlar", "L4_mektup"],
+   "en": "Glue paws L4A, muzzles L4B, and envelope L4C onto L3 using the guide lines.",
+   "tr": "L4A patilerini, L4B burunları ve L4C mektubunu kılavuz çizgilerine göre L3 üzerine yapıştırın."
+  },
+  {
+   "eski": ["L1_arka_plaka", "L2_cerceve_ve_bulut", "L2_yazi", "L3_ayiciklar", "L4_ayaklar", "L4_burunlar", "L4_mektup"],
+   "yeni": ["L5_kalp_muhur"],
+   "acilim": [0, 0, 45],
+   "balon": ["L5_kalp_muhur"],
+   "en": "Glue heart seal L5 onto the centre of envelope L4C using the guide line.",
+   "tr": "L5 kalp mührünü kılavuz çizgisine göre L4C mektubunun ortasına yapıştırın."
+  },
+  {
+   "eski": ["L1_arka_plaka", "L2_cerceve_ve_bulut", "L2_yazi", "L3_ayiciklar", "L4_ayaklar", "L4_burunlar", "L4_mektup", "L5_kalp_muhur"],
+   "yeni": ["K2_taban_ust"],
+   "acilim": [0, -30, 0],
+   "balon": ["K2_taban_ust"],
+   "en": "Slide upper base plate S1 onto the bottom tabs from below and glue.",
+   "tr": "Üst kaide plakası S1 parçasını alttan dillere geçirip yapıştırın."
+  },
+  {
+   "eski": ["L1_arka_plaka", "L2_cerceve_ve_bulut", "L2_yazi", "L3_ayiciklar", "L4_ayaklar", "L4_burunlar", "L4_mektup", "L5_kalp_muhur", "K2_taban_ust"],
+   "yeni": ["K1_taban_alt"],
+   "acilim": [0, -30, 0],
+   "balon": ["K1_taban_alt"],
+   "en": "Slide lower base plate S2 onto the tabs from below and glue flush.",
+   "tr": "Alt kaide plakası S2 parçasını alttan dillere geçirip düz hizalayarak yapıştırın.",
+   "detay": true
+  }
+ ]
+}

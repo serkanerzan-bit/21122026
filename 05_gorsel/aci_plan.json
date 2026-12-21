@@ -1,0 +1,73 @@
+{
+ "sinif": "duz",
+ "yuz_sayisi": 1,
+ "yuzler": [
+  {
+   "imza": [
+    "on"
+   ],
+   "parcalar": [
+    "K1_taban_alt",
+    "K2_taban_ust",
+    "L1_arka_plaka",
+    "L2_cerceve_ve_bulut",
+    "L2_yazi",
+    "L3_ayiciklar",
+    "L4_ayaklar",
+    "L4_burunlar",
+    "L4_mektup",
+    "L5_kalp_muhur"
+   ]
+  }
+ ],
+ "acilar": [
+  {
+   "ad": "on",
+   "az": 0,
+   "el": 8,
+   "tur": "ana",
+   "gorunen": [
+    0
+   ]
+  },
+  {
+   "ad": "sag_ust",
+   "az": 25,
+   "el": 22,
+   "tur": "aci",
+   "gorunen": [
+    0
+   ]
+  },
+  {
+   "ad": "sol_alt",
+   "az": -25,
+   "el": -6,
+   "tur": "aci",
+   "gorunen": [
+    0
+   ]
+  },
+  {
+   "ad": "yakin",
+   "az": 15,
+   "el": 10,
+   "tur": "yakin",
+   "gorunen": [
+    0
+   ]
+  },
+  {
+   "ad": "baglam",
+   "az": 0,
+   "el": 10,
+   "tur": "baglam",
+   "gorunen": [
+    0
+   ]
+  }
+ ],
+ "eksik": [],
+ "gecisler_acilar": "on:0:8,sag_ust:25:22,sol_alt:-25:-6,yakin:15:10",
+ "not": "yakin açısı gecisler.py ile kısa uzaklıkta (ör. --uzaklik 290) ayrıca üretilir; baglam = kullanım yerinde ön kare"
+}
