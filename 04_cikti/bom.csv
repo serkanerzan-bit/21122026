@@ -1,0 +1,11 @@
+kod,katman,ust,adet_kati,genislik_mm,yukseklik_mm,kalinlik_mm,alan_mm2,ic_kesim,malzeme,birlesim,not
+K1_taban_alt,-1,,1,213.0,66.8,3.0,11003.8,2,3 mm huş kontrplak,yatay kaide,büyük oval alt kaide (diller tam geçer)
+K2_taban_ust,0,,1,205.0,61.99,3.0,9810.6,2,3 mm huş kontrplak,yatay kaide,üst oval kaide (tek yuva)
+L1_arka_plaka,1,,1,175.0,196.0,3.0,30243.7,0,3 mm huş kontrplak,geçme,kemer arka plaka + çift geçme dili + yıldız/zarf/tırtıklı posta pulu ENGRAVE
+L2_cerceve_ve_bulut,2,L1_arka_plaka,1,175.0,190.0,3.0,15456.7,3,3 mm huş kontrplak,yapıştırma,kemer çerçeve + V-zarf kapağı + ayrım çizgili bulutlar & 4 yan kalp
+L2_yazi,2,L1_arka_plaka,11,150.0,16.98,3.0,1463.8,2,3 mm huş kontrplak,yapıştırma,"SENDING LOVE kabartma harfleri (DejaVuSans-Bold, geniş D/O delikleri, GUIDE ile)"
+L3_ayiciklar,3,L2_cerceve_ve_bulut,1,97.82,75.31,3.0,5636.5,0,3 mm huş kontrplak,yapıştırma,sol fiyonklu & sağ papyonlu ayıcık çifti (%100 L2 destekli)
+L4_ayaklar,4,L3_ayiciklar,2,90.69,19.84,3.0,512.3,0,3 mm huş kontrplak,yapıştırma,ayıcıkların ayrı katman ön ayak patileri (döndürülmüş parmak gravürlü)
+L4_burunlar,4,L3_ayiciklar,2,69.55,13.65,3.0,401.3,0,3 mm huş kontrplak,yapıştırma,ayıcıkların ayrı katman burun elipsleri + burun/ağız ENGRAVE
+L4_mektup,4,L3_ayiciklar,1,51.19,30.27,3.0,1234.3,0,3 mm huş kontrplak,yapıştırma,3 parmaklı patilerle kavranan kalp mühürlü mektup zarfı
+L5_kalp_muhur,5,L4_mektup,1,15.4,13.13,3.0,125.2,0,3 mm huş kontrplak,yapıştırma,mektup üzerindeki kabartma kalp mühür

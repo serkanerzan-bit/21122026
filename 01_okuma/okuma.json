@@ -1,0 +1,133 @@
+{
+  "urun_adi": "ask_postasi_sending_love",
+  "urun_tipi": "kaideli",
+  "olculer_mm": {
+    "genislik": 175,
+    "yukseklik": 190,
+    "kaide_genislik": 205,
+    "kaide_derinlik": 62
+  },
+  "malzeme": "huş kontrplak",
+  "kalinlik_mm": 3.0,
+  "referans_tipi": "boyasiz",
+  "katman_sirasi": [
+    "L1_arka_plaka",
+    "L2_cerceve_zarf_bulut",
+    "L3_ayiciklar_ve_kalpler",
+    "L4_mektup_ve_yazi",
+    "L5_kalp_muhur",
+    "K1_taban_alt",
+    "K2_taban_ust"
+  ],
+  "parcalar": [
+    {
+      "ad": "L1_arka_plaka",
+      "katman": 1,
+      "aciklama": "Kemer formlu tam dolu arka plaka (alt kenarda kaideye geçme dilleri). Üstte 3 adet 4-köşeli yıldız gravürü, zarf alanında harf hizalama ve posta pulu/damga gravürü.",
+      "turetim": "dış kontur + tab dilleri; ENGRAVE (yıldızlar, posta pulu, damga, GUIDE)",
+      "adet": 1
+    },
+    {
+      "ad": "L2_cerceve_zarf_bulut",
+      "katman": 2,
+      "aciklama": "Kemer dış çerçevesi, alt zarf V-kapağı (kesik dikiş çizgileri ENGRAVE), yan bulutlar, üst sağ bulut ve ayıcıkların oturduğu alt bulut tabanı.",
+      "turetim": "dış/iç pencere konturu; ENGRAVE dikiş ve bulut iç çizgileri",
+      "adet": 1
+    },
+    {
+      "ad": "L3_ayiciklar_ve_kalpler",
+      "katman": 3,
+      "aciklama": "Yan yana oturan iki ayıcık (solda kulak fiyonklu & kirpikli, sağda papyonlu; yüz/kürk/pati detayları ENGRAVE) ve yanlardaki 4 adet kalp (çerçeve/buluta bindirmeli).",
+      "turetim": "kesim konturu + ENGRAVE detayları",
+      "adet": 1
+    },
+    {
+      "ad": "L4_mektup_ve_yazi",
+      "katman": 4,
+      "aciklama": "Ayıcıkların ellerinde tuttuğu dikdörtgen mektup zarfı (katlama çizgileri ENGRAVE) ve alt kısımda 'SENDING LOVE' kalın kabartma harfleri.",
+      "turetim": "kesim konturu + L1/L2 üzerinde C01 GUIDE hizalama",
+      "adet": 1
+    },
+    {
+      "ad": "L5_kalp_muhur",
+      "katman": 5,
+      "aciklama": "Mektup zarfının tam ortasındaki kabartma kalp mühür.",
+      "turetim": "kesim konturu",
+      "adet": 1
+    },
+    {
+      "ad": "K1_taban_alt",
+      "katman": 1,
+      "aciklama": "Büyük oval alt taban plakası (geçme dillerini taşıyan dolu veya tam geçmeli alt katman).",
+      "turetim": "yatay kaide kesim konturu",
+      "adet": 1
+    },
+    {
+      "ad": "K2_taban_ust",
+      "katman": 2,
+      "aciklama": "Üst oval kaide plakası (pano altındaki geçme dilleri için tek/çift yuva kesimli).",
+      "turetim": "yatay kaide dış kontur + geçme yuvası",
+      "adet": 1
+    }
+  ],
+  "simetri": "dikey orta eksen (kemer, kaide, V-zarf kapağı ve 'SENDING LOVE' ortalı; ayıcıklar çift simetrik pozda, aksesuar ve üst sağ bulut/posta pulu asimetrik)",
+  "yazilar": [
+    {
+      "metin": "SENDING LOVE",
+      "rol": "ana_baslik",
+      "font_adayi": "Sniglet-ExtraBold",
+      "yontem": "kesim"
+    }
+  ],
+  "kabul_kriterleri": [
+    {
+      "id": "K1",
+      "tanim": "Kemer silüet genişlik/yükseklik oranı ve kaide oranı referansla uyumlu (±%5)",
+      "olcum_yontemi": "2B yan yana / oran ölçümü",
+      "kritik": true
+    },
+    {
+      "id": "K2",
+      "tanim": "Öğe sayıları birebir korunmuş: 2 ayıcık (fiyonk + papyon), 1 mektup + 1 kalp mühür, 4 yan kalp, 2 yan bulut + 1 üst sağ bulut + 1 alt bulut, 3 gravür yıldız, 1 posta pulu/damga",
+      "olcum_yontemi": "2B görsel sayım",
+      "kritik": true
+    },
+    {
+      "id": "K3",
+      "tanim": "Ayıcık yüz hatları, kulak fiyonku, papyon, pati detayları ve zarf V-dikiş çizgileri temiz ENGRAVE olarak okunaklı",
+      "olcum_yontemi": "2B yakın plan kontrolü",
+      "kritik": true
+    },
+    {
+      "id": "K4",
+      "tanim": "'SENDING LOVE' yazısı tek satırda, eşit aralıklı, harf iç boşlukları kapanmadan kesilebilir kalınlıkta ve alt zarf kapağıyla çakışmıyor",
+      "olcum_yontemi": "2B yakın plan + denetim.py",
+      "kritik": true
+    },
+    {
+      "id": "K5",
+      "tanim": "Yüzen/desteksiz parça yok: yan kalpler çerçeve veya bulutlara ≥ 2 mm bindirmeli ya da L1 üzerinde C01 GUIDE ile destekli",
+      "olcum_yontemi": "denetim.py + 2B kontrol",
+      "kritik": true
+    },
+    {
+      "id": "K6",
+      "tanim": "Kaideli montaj sağlam: geçme dilleri K1/K2 yuvalarına tam oturuyor, devrilme güvenlik katsayısı ≥ 2.5",
+      "olcum_yontemi": "yatay_denetle + devrilme_denetle + 3B görüntüleyici",
+      "kritik": true
+    },
+    {
+      "id": "K7",
+      "tanim": "Tüm parçalarda 0-token sayısal denetim hatası = 0",
+      "olcum_yontemi": "denetim.py",
+      "kritik": true
+    }
+  ],
+  "varsayimlar": [
+    "Hedef pano ölçüsü ~175 × 190 mm, kaide ~205 × 62 mm, malzeme 3.0 mm huş kontrplak (ONAY 1 onaylı).",
+    "Kaide tek yuvalı: yalnız L1_arka_plaka dilleri kaidenin K2 ve K1 katmanlarından geçer (ONAY 1 onaylı).",
+    "Yanlardaki 4 küçük kalp DIY montajını kolaylaştırmak için çerçeveye/bulutlara tek parça olarak birleştirilir (ONAY 1 onaylı).",
+    "Boyasız DIY kiti olduğu için tüm çizgisel detaylar ENGRAVE (kırmızı dolu kazıma), yapıştırma rehberleri C01 GUIDE (mavi) olarak planlanmıştır."
+  ],
+  "acik_sorular": []
+}

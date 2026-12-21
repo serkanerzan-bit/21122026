@@ -1,0 +1,59 @@
+{
+  "isaretler": [
+    {
+      "tip": "igne",
+      "parca": "L2_cerceve_ve_bulut",
+      "katman": 2,
+      "nokta": [
+        -70.17,
+        74.69,
+        6
+      ],
+      "kamera": {
+        "konum": [
+          126.97,
+          -62.82,
+          401.06
+        ],
+        "hedef": [
+          0,
+          -98,
+          0
+        ],
+        "patlat": 0
+      },
+      "not": "Bulutları çerçevenün konturune göre bölecek şekilde ayır. Çerçeve bulutu kesmiş olsun.",
+      "tur": 5,
+      "zaman": "2026-12-21T19:50:24.070Z",
+      "durum": "acik"
+    },
+    {
+      "tip": "igne",
+      "parca": "L2_cerceve_ve_bulut",
+      "katman": 2,
+      "nokta": [
+        52.54,
+        94.28,
+        6
+      ],
+      "kamera": {
+        "konum": [
+          126.97,
+          -62.82,
+          401.06
+        ],
+        "hedef": [
+          0,
+          -98,
+          0
+        ],
+        "patlat": 0
+      },
+      "not": "Katman 2'deki bulut ayıcıkların arkasını desteklemiyor. Baş ve omuz kısımlarının arkasını doldur.",
+      "tur": 5,
+      "zaman": "2026-12-21T19:51:19.834Z",
+      "durum": "acik"
+    }
+  ],
+  "renkler": {}
+}

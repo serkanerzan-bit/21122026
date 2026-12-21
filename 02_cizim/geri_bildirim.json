@@ -1,0 +1,168 @@
+{
+  "tur": 3,
+  "sayisal_denetim": {
+    "hata": 0,
+    "uyarilar": [
+      "L3_ayiciklar destek orani %40 (2228.5 mm²) — baslar ve ust govde acik kemer boslugunda L1 uzerinde 3 mm one cikiyor (yapisal olarak yeterli, montajda dikkat gerektirir).",
+      "Kucuk <1 mm ince bolge uyarilari: L1_arka_plaka (0.22 mm²), L2_cerceve_ve_bulut (1.02 mm²), L2_yazi (2.42 mm²), L5_kalp_muhur (0.25 mm²).",
+      "L4_mektup tasma: 193.331 mm² (izinli — iki ayicik arasindaki boslukta).",
+      "Katman notu: okuma.json L4_mektup_ve_yazi olarak planlamisti; model.py yaziyi L2_yazi (L1 uzerinde) yerlestirdi — referans derinligiyle daha uyumlu ve mekanik olarak daha saglam."
+    ]
+  },
+  "kriter_sonuclari": [
+    {
+      "id": "K1",
+      "durum": "gecti",
+      "not": "Pano 175.0 × 190.0 mm (oran 0.921), K2_taban_ust 205.0 × 62.0 mm, K1_taban_alt 213.0 × 66.8 mm (+%3.9 basamak). Kemer silueti ve kaide oranlari referansla ±%5 icinde uyumlu."
+    },
+    {
+      "id": "K2",
+      "durum": "gecti",
+      "not": "Oge sayilari birebir korunmus: 2 ayicik (sol fiyonk+kirpik, sag papyon+tepe tuyu), 1 mektup + 1 kalp muhur, 4 yan kalp, 2 yan bulut + 1 ust sag bulut + 1 alt bulut, 3 gravur 4-koseli yildiz, 1 tirtikli posta pulu ve 4 dalgali damga. (Alt bulutun V-kapak ile gorsel ayrisma sorunu K3 altinda kritik olarak isaretlendi.)"
+    },
+    {
+      "id": "K3",
+      "durum": "kismi",
+      "not": "Yuz hatlari, goz parlamalari, kirpikler, kulak fiyonku, papyon, tepe tuyu, V-dikis cizgileri, dis pati yastiklari ve posta pulu/damga temiz ve okunakli. Ancak yakin planlarda 2 kritik gorsel/anatomik kusur kaldi: (1) Alt bulut V-kapagin icine kadar diyagonal kesilerek neredeyse birlesmis, V ucunun hemen ustunde uclari kesik dalgali ince bir kazima seridi (biyik/cizik gibi) ve daracik bosluk olusturmus; (2) Ayiciklarin zarfi tutan patileri dondurulmemis yatay parmak cizgileriyle sert E-klip gibi duruyor ve sag ayicigin kol cizgisi neredeyse gorunmedigi icin sag pati govdeden kopuk gibi okunuyor."
+    },
+    {
+      "id": "K4",
+      "durum": "gecti",
+      "not": "'SENDING LOVE' tek satirda, eksiksiz, esit aralikli, D/O ic delikleri genis ve acik (>=2.5 mm assert gecti), V-kapak ve cerceveden rahat mesafede, 11/11 harf L1 uzerinde %100 destekli. (Referanstaki yuvarlatilmis ve ic konturlu Sniglet gorunumu yerine DejaVuSans-Bold duz kenarli kullanilmasi kozmetik fark.)"
+    },
+    {
+      "id": "K5",
+      "durum": "gecti",
+      "not": "Yuzen veya desteksiz parca yok: L2_cerceve_ve_bulut tek kati govde (4 yan kalp, 4 bulut, kemer cercevesi ve V-kapak birlesik). Diger tum parcalar tek kati (L2_yazi 11/11 harf L1 uzerinde %100 destekli). L3_ayiciklar %40 (2228.5 mm²) destek uyarisi yapisal engel degil."
+    },
+    {
+      "id": "K6",
+      "durum": "gecti",
+      "not": "Iki gecme dili K2 ve K1 yuvalarina tum kenarlardan 0.12 mm boslukla tam oturuyor (izin 0.05–0.3 mm). Omuz ve alt yuz acikligi 0.0 mm. Agirlik merkezi 68.5 mm, en kucuk kaide payi 31.11 mm, devrilme acisi 24.4° (pay/yukseklik = 0.454; 0.15 uyari esiginin >3 kati, 5.0° hata esiginin 4.88 kati >= 2.5). On yakin planda K1 altindaki ince cizgiler 0.0 mm flush kenarin 2B cizgi kalinligi artefaktidir."
+    },
+    {
+      "id": "K7",
+      "durum": "gecti",
+      "not": "denetim.md sonucu: 'butun denetimler gecti' ve 'Girisim ve gecme: gecti', hata sayisi = 0."
+    }
+  ],
+  "kor_tanima_etsy_testi": [
+    {
+      "motif": "sol_ayicik_ve_fiyonk",
+      "tanima": "Kulaginda kurdele fiyonklu, kirpikli sevimli ayicik",
+      "etsy_kalitesi": "gecti",
+      "not": "Yuz ifadesi, goz parlamalari, yanak cizgileri, fiyonk ve dis pati yastigi gayet sevimli ve temiz."
+    },
+    {
+      "motif": "sag_ayicik_ve_papyon",
+      "tanima": "Basinda tuy tutami ve papyonu olan sevimli ayicik",
+      "etsy_kalitesi": "gecti",
+      "not": "Yuz, papyon ve sac tutami hemen taniniyor; dis bacak/kuyruk ayrimi hafif sade (kozmetik)."
+    },
+    {
+      "motif": "ayicik_kollari_ve_tutma_patileri",
+      "tanima": "Mektup tutan iki kucuk E-sekilli klips/pence",
+      "etsy_kalitesi": "kritik",
+      "not": "Sag ayicigin ic kol cizgisi govde/papyon/zarf arkasinda kaybolmus, sag pati govdeden kopuk gibi duruyor. Her iki patinin parmak ayirma cizgileri (-3.5° yerine 0° yatay) duz ve sert."
+    },
+    {
+      "motif": "mektup_ve_kalp_muhur",
+      "tanima": "Hafif egik, ortasinda kalp muhurlu mektup zarfi",
+      "etsy_kalitesi": "gecti",
+      "not": "Oran, egim ve kalp muhur temiz; katlama cizgileri kalp muhurun arkasinda duzgunce kesiliyor (estetik.md §2 uyumlu)."
+    },
+    {
+      "motif": "alt_bulut_ve_zarf_v_kapak",
+      "tanima": "Zarf V-kapagi ustunde ince bir yarikla ayrilmis kirik dalgali cizgi / biyik benzeri kazima artigi",
+      "etsy_kalitesi": "kritik",
+      "not": "bulut_alt yanlarda v_kapak ile diyagonal duz cizgide neredeyse yapisiyor; ortada sadece 2-3 basik lob ve uclari v_kapak.buffer(0.8) ile kut kesilmis cift kenarli dalgali bir cizgi kaliyor. Referanstaki koyu golge kanalli pofuduk bulut-zarf ayrimi kaybolmus."
+    },
+    {
+      "motif": "yan_bulutlar_ve_4_yan_kalp",
+      "tanima": "Iki yanda pofuduk bulutlar ve dort dolgun kalp",
+      "etsy_kalitesi": "gecti",
+      "not": "Siluetler temiz, simetrik ve cerceveye saglam birlesik."
+    },
+    {
+      "motif": "ust_sag_bulut_ve_3_yildiz",
+      "tanima": "Sag ustte bulut parcasi ve 3 adet 4-koseli parilti yildizi",
+      "etsy_kalitesi": "gecti",
+      "not": "Yildizlar keskin ve dengeli; ust sag bulut referansa gore biraz ince/basik ve ic cizgisi kemere acik bitiyor (kozmetik)."
+    },
+    {
+      "motif": "posta_pulu_ve_damga",
+      "tanima": "Tirtikli posta pulu ve 4 dalgali iptal damgasi",
+      "etsy_kalitesi": "gecti",
+      "not": "Cok keskin, temiz ve gercekci; Etsy vitrin kalitesinde."
+    },
+    {
+      "motif": "zarf_alt_dikis_cizgileri",
+      "tanima": "Zarf alt katlama kesik cizgileri",
+      "etsy_kalitesi": "kismi",
+      "not": "Okunuyor ancak V-kapak alt kenarina ulasmadan 5–8 mm erken bitiyor ve alt koselere inmiyor (kozmetik)."
+    },
+    {
+      "motif": "sending_love_yazisi",
+      "tanima": "SENDING LOVE kabartma harfleri",
+      "etsy_kalitesi": "gecti",
+      "not": "Okunakli, esit aralikli ve delikleri acik. Referanstaki yumusak yuvarlak koseli font ve harf ici gravur cercevesi eklenirse daha sicak gorunur (kozmetik)."
+    },
+    {
+      "motif": "cift_katli_oval_kaide",
+      "tanima": "Cift kademeli oval masaustu kaidesi",
+      "etsy_kalitesi": "gecti",
+      "not": "Temiz ve oranli; saglam gecme oturmasi."
+    }
+  ],
+  "bulgular": [
+    {
+      "kriter": "K3",
+      "parca": "L2_cerceve_ve_bulut",
+      "parametre": "bulut_alt / v_ust_alan / l2_eng (model.py:324-336, 351-357)",
+      "sorun": "bulut_alt yanlarda v_ust_alan ile zarf_y_kenar + 3.0 mm seviyesine kadar diyagonal duz kesilerek v_kapak ile neredeyse sifir boslukta birlesiyor; ortada ise yalnizca V-ucu ustunde basik loblar ve v_kapak.buffer(0.8) ile kut kesilmis, acik uclu dalgali bir kazima artigi (biyik/lazer hatasi gibi) kaliyor. Referanstaki koyu golge kanali icindeki pofuduk alt bulut silueti bozulmus.",
+      "onerilen_degisiklik": "bulut_alt dairelerini 3–5 mm yukari/daha derli toplu tasiyarak V-kapak ust kenarindan tum merkez boyunca (|x| < 52 mm) en az 4.0–5.0 mm temiz L1 golge boslugu birak (yalnizca dis yanlarda x=±56..±68 kopruyle bagla). l2_eng icindeki ic_kenar kazimasini v_kapak'a gore kesmek yerine bulut_alt'i kendi kapali lob formu icinde tutarak V-ucu ustunde acik uclu/kirik dalgali cizgi olusmasini tamamen engelle.",
+      "oncelik": "kritik"
+    },
+    {
+      "kriter": "K3",
+      "parca": "L3_ayiciklar, L4_mektup",
+      "parametre": "kol_ic / ic_kol_ciz (model.py:180-183, 235-241) ve pati_sol / pati_sag / pati_eng (model.py:436-471)",
+      "sorun": "Ayiciklarin mektubu tutan patileri dondurulmemis yatay parmak cizgileri (pati_eng) nedeniyle sert E-klip/tarak gibi gorunuyor. Ayrica her iki ayicikta alt kol konturu yok ve sag ayicigin ic kol cizgisi zarf/papyon arkasinda kayboldugu icin sag pati govdeden kopuk bir pence gibi duruyor.",
+      "onerilen_degisiklik": "pati_eng parmak cizgilerini zarf gibi -3.5° dondur ve yumusak kavisli/yuvarlak uclu parmak ayrimlari ciz. L3_ayiciklar uzerinde hem sol hem sag ayicikta omuzdan zarf kenarindaki patiye kesintisiz uzanan ust + alt Bezier kol egrilerini (kol_ciz/ic_kol_ciz) belirginlestir ve sag ayicikta papyon ile pati arasinda kol gorunurlugunu ac.",
+      "oncelik": "kritik"
+    },
+    {
+      "kriter": "K3",
+      "parca": "L1_arka_plaka",
+      "parametre": "dikis_zarf (model.py:405-409)",
+      "sorun": "Alt zarf diyagonal kesik cizgileri (-22/+22, zarf_y_uc - 4 noktasinda bitis) v_kapak alt kenarina ulasmadan ~5–8 mm erken kesiliyor; ayrica alt dis koselere inmiyor.",
+      "onerilen_degisiklik": "dikis_zarf bitis noktalarini v_kapak alt kenarina 1.5–2.0 mm kalacak sekilde uzat (ve istenirse alt kose uclarini (-W/2+7, H-10) seviyesine cekip yazi_geom.buffer(1.4) ile kirp).",
+      "oncelik": "kozmetik"
+    },
+    {
+      "kriter": "K3",
+      "parca": "L3_ayiciklar",
+      "parametre": "ayak_dis / ayak_ic / kuyruk_ciz (model.py:173-177, 242-254)",
+      "sorun": "Her iki ayicigin alt yarisi govdeden yeterince ayrismiyor; dis ayaklarin ic kalca ayrım cizgisi kisa/eksik ve ic ayaklarda (ayak_ic) hic gravur cizgisi yok.",
+      "onerilen_degisiklik": "Dis ayak/govde birlesimine yumusak Bezier kalca/bacak cizgisi ve zarfin hemen altindan hafif gorunen ic pati kavisi ekle.",
+      "oncelik": "kozmetik"
+    },
+    {
+      "kriter": "K2",
+      "parca": "L2_cerceve_ve_bulut",
+      "parametre": "bulut_ust (model.py:321, 352)",
+      "sorun": "Ust sag bulut kemer ic kenarina biraz gomulu/basik kaliyor ve ic gravur cizgisi kemerde ince acik bir yay gibi duruyor.",
+      "onerilen_degisiklik": "bulut_ust dairelerini ~2 mm asagi ve biraz daha dolgun alip ic cizgiyi kemer kenarindan daha temiz sonlandir.",
+      "oncelik": "kozmetik"
+    },
+    {
+      "kriter": "K4",
+      "parca": "L2_yazi",
+      "parametre": "DEJAVU_BOLD / P['yazi_kalinlastir'] (model.py:25, 47-52, 360-397)",
+      "sorun": "DejaVuSans-Bold teknik olarak mukemmel okunuyor ancak referanstaki yumusak yuvarlatilmis Sniglet-ExtraBold karakterinden ve harf ici gravur konturundan daha keskin/sade duruyor.",
+      "onerilen_degisiklik": "Yuvarlatilmis bir font (Sniglet-ExtraBold veya Fredoka/Nunito) ve istege bagli ince ic gravur cizgisi kullanilarak referans sicakligi yakalanabilir.",
+      "oncelik": "kozmetik"
+    }
+  ],
+  "karar": "kullaniciya_danis"
+}
