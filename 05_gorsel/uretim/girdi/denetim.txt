@@ -1,0 +1,8 @@
+urun_V_cicekci_on: render↔desen IoU 0.992 ✓
+urun_V_mektup_on: render↔desen IoU 0.992 ✓
+urun_V_pencere_on: render↔desen IoU 0.992 ✓
+urun_V_pencere_sag_ust: render↔desen IoU 0.992 ✓
+urun_V_pencere_sol_alt: render↔desen IoU 0.982 ✓
+urun_V_pencere_yakin: render↔desen IoU 0.994 ✓
+urun_W_atolye_on: render↔desen IoU 0.992 ✓
+urun_boyasiz_on: render↔desen IoU 0.992 ✓

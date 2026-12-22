@@ -1,0 +1,28 @@
+{
+ "firca": {
+  "K1_taban_alt": 0,
+  "K2_taban_ust": 0,
+  "L1_arka_plaka": 0,
+  "L2_cerceve_ve_bulut": 0,
+  "L2_yazi": 0,
+  "L3_ayiciklar": 0,
+  "L4_ayaklar": 0,
+  "L4_burunlar": 0,
+  "L4_mektup": 0,
+  "L5_kalp_muhur": 0,
+  "varsayilan": 0
+ },
+ "firca_yon": null,
+ "kenar": 0.12,
+ "nokta": [],
+ "nokta_mm": 2.2,
+ "nokta_ara": 11,
+ "nokta_renk": "#ffffff",
+ "eskitme": [],
+ "eskitme_koyu": 0.3,
+ "eskitme_mm": 8,
+ "eskitme_opak": 0.75,
+ "tasma": [],
+ "tasma_mm": 0.15,
+ "tasma_en_cok_mm": 0.5
+}

@@ -2,7 +2,7 @@
   "urun_adi": "Aşk Postası (Sending Love) — DIY Masaüstü Dekoru",
   "nesne_en": "layered wooden Valentine tabletop display with two teddy bears holding a love letter",
   "desen_en": "layered arch frame, puffy clouds, four side hearts, two cute teddy bears holding a heart-sealed envelope, raised SENDING LOVE lettering, engraved postage stamp and stitch lines on a double-layered oval stand",
-  "yazilar_en": ["SENDING LOVE"],
+  "yazilar_en": "SENDING LOVE",
   "sinif": "duz",
   "ana_aci": "on",
   "acilar": [
@@ -12,7 +12,7 @@
     {"ad": "yakin", "az": 15, "el": 10, "tur": "yakin", "uzaklik": 290},
     {"ad": "baglam", "az": 0, "el": 10, "tur": "baglam"}
   ],
-  "diy": true,
+  "diy": {"nokta_renk": "#ffffff", "firca": 0},
   "boya": "#f7efe6",
   "parca_renk": {
     "K1_taban_alt": "#8c5a3c",

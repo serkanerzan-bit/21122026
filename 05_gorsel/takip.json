@@ -1,0 +1,171 @@
+{
+ "tarih": "2026-12-22 04:35",
+ "urun": "Aşk Postası (Sending Love) — DIY Masaüstü Dekoru",
+ "ozet": {
+  "toplam": 13,
+  "standart": 10,
+  "diy": 0,
+  "sahne": 3,
+  "gelen_olan": 0,
+  "iki_k_olan": 0,
+  "teslim_olan": 0
+ },
+ "istekler": [
+  {
+   "no": 1,
+   "istek": "01_on_pencere",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 2,
+   "istek": "02_on_mektup",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 3,
+   "istek": "03_on_cicekci",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 4,
+   "istek": "04_on_atolye",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 5,
+   "istek": "05_on_pencere_boyasiz",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 6,
+   "istek": "06_sag_ust_bahar",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 7,
+   "istek": "07_sol_alt_giris_konsol",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 8,
+   "istek": "08_yakin_mutfak_raf",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 9,
+   "istek": "09_parcalar_atolye_boyasiz",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 10,
+   "istek": "10_sag_ust_cicekci",
+   "tur": "standart",
+   "klasor": "istek",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 201,
+   "istek": "201_hediye_ani",
+   "tur": "sahne",
+   "klasor": "istek_sahne",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 202,
+   "istek": "202_raf_kitap",
+   "tur": "sahne",
+   "klasor": "istek_sahne",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  },
+  {
+   "no": 203,
+   "istek": "203_boyama_masasi_diy",
+   "tur": "sahne",
+   "klasor": "istek_sahne",
+   "gelen_aday": 0,
+   "iki_k_tam": 0,
+   "goz_gecen": 0,
+   "goz_kalan": 0,
+   "teslim": [],
+   "durum": "bekliyor"
+  }
+ ]
+}
